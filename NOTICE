@@ -1,0 +1,24 @@
+pgremlin Local
+Copyright 2026 Pushkal Gupta
+
+Licence
+
+Version 0.1.0 and every later version of pgremlin Local are made available under the
+Functional Source License, Version 1.1, ALv2 Future License (FSL-1.1-ALv2); see
+LICENSE.md. Each version becomes available under the Apache License, Version 2.0 on the
+second anniversary of its release, as that licence sets out.
+
+Version 0.0.1, released under the name PGhestia, was made available under the Apache
+License, Version 2.0. Copies of 0.0.1 keep that licence
+(https://www.apache.org/licenses/LICENSE-2.0).
+
+Third-party software
+
+pgremlin Local starts and talks to llama-server from llama.cpp
+(https://github.com/ggml-org/llama.cpp), Copyright (c) The ggml authors,
+released under the MIT License. llama.cpp is not bundled with pgremlin Local; you
+install it yourself, and it stays under its own licence. pgremlin Local reads the GGUF
+file format and llama.cpp's quantisation type values to size models.
+
+The optional "bench" extra installs MLX (MIT License) and NumPy (BSD 3-Clause License)
+from their own distributions; they are not bundled either.
